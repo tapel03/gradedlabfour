@@ -1,0 +1,52 @@
+.column {
+float: left;
+margin-right: 1em;
+}
+#comparearea { clear: left; }
+#differences li {
+font-family: monospace;
+white-space: pre;
+}
+.nochange { background-color: #ccffcc; }
+.change { background-color: #e5b7b7;
+font-weight: bold;}
+
+
+
+/* Make each column stack its button and result vertically */
+.column {
+    float: left;
+    margin-right: 1em;
+    display: flex;
+    flex-direction: column; /* stack elements vertically */
+    align-items: flex-start; /* left-align children */
+}
+
+/* Move buttons under the first column (Expected output) */
+#compare-btn {
+    margin-top: 0.5em;
+}
+
+#clear-btn {
+    margin-top: 0.5em;
+}
+
+/* Style the result list to appear below the buttons */
+#result {
+    margin-top: 0.5em;
+    padding-left: 1em;
+    list-style-type: none;
+    width: 100%;
+}
+
+/* Optional: style result items */
+#result li {
+    font-family: monospace;
+    white-space: pre;
+    padding: 0.2em 0;
+}
+
+/* Clear floats after columns if needed */
+#compare-area {
+    clear: both;
+}
